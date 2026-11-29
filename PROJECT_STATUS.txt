@@ -1,0 +1,1 @@
+Project scaffold uploaded. Run the notebook in Google Colab to retrieve live data and generate actual numerical results, CSV outputs, and charts. No market-data results are claimed until execution is completed.
